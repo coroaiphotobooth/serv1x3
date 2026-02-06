@@ -1,0 +1,1 @@
+// DEPRECATED. Use /pages/CameraPage.tsx in root.

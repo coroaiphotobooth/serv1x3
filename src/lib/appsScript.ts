@@ -1,0 +1,1 @@
+// DEPRECATED. Use /lib/appsScript.ts in root.

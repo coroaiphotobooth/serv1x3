@@ -1,0 +1,1 @@
+// DEPRECATED. Use /lib/storage.ts in root.

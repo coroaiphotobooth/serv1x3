@@ -1,0 +1,1 @@
+// DEPRECATED. Use /pages/ResultPage.tsx in root.

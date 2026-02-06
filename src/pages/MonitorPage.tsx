@@ -1,0 +1,1 @@
+// DEPRECATED. Use /pages/MonitorPage.tsx in root.

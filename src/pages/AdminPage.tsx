@@ -1,0 +1,1 @@
+// DEPRECATED. Use /pages/AdminPage.tsx in root.

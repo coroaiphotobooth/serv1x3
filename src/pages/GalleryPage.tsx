@@ -1,0 +1,1 @@
+// DEPRECATED. Use /pages/GalleryPage.tsx in root.
